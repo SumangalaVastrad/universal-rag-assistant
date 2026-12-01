@@ -4,6 +4,7 @@
 
 https://github.com/user-attachments/assets/6d7a1154-dc21-4543-8e58-4b6e5fc00231
 
+
 A retrieval-augmented generation (RAG) system built with **Python**, **LangChain**, **FAISS**, and **Groq LPU**, designed to ingest and query heterogeneous document collections (research papers, technical reports, tabular data, and resumes) with grounded source citations.
 
 ---
